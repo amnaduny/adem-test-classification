@@ -1,0 +1,17 @@
+,coef_mean,coef_std,sign_consistency
+visual_attention__vel_median,0.819,0.095,1.0
+visual_attention__log_bcea,0.704,0.085,1.0
+visual_attention__turn_angle_mean,0.69,0.094,1.0
+visual_search__bino_corr,-0.572,0.097,1.0
+presaccade__bino_corr,0.52,0.09,1.0
+presaccade__turn_angle_mean,-0.385,0.076,1.0
+visual_search__log_bcea,-0.376,0.12,1.0
+antisaccade__bino_corr,-0.365,0.102,1.0
+presaccade__log_bcea,-0.312,0.075,1.0
+visual_search__turn_angle_mean,0.29,0.097,1.0
+visual_attention__bino_corr,-0.268,0.114,1.0
+visual_search__vel_median,-0.152,0.09,0.95
+antisaccade__turn_angle_mean,0.135,0.086,0.9
+antisaccade__vel_median,-0.128,0.091,0.95
+presaccade__vel_median,-0.117,0.082,0.9
+antisaccade__log_bcea,0.105,0.079,0.95

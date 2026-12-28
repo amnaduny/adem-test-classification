@@ -1,0 +1,22 @@
+{
+  "accuracy": 0.6,
+  "balanced_accuracy": 0.6,
+  "roc_auc": 0.6100000000000001,
+  "sensitivity": 0.6,
+  "specificity": 0.6,
+  "precision": 0.6,
+  "npv": 0.6,
+  "f1": 0.6,
+  "mcc": 0.2,
+  "tp": 6.0,
+  "fn": 4.0,
+  "tn": 6.0,
+  "fp": 4.0,
+  "perm_accuracy": 0.6,
+  "perm_chance_mean": 0.5499999999999999,
+  "p_value": 0.40594059405940597,
+  "final_best_params": {
+    "logisticregression__alpha": 3.1622776601683795,
+    "logisticregression__l1_ratio": 0.0
+  }
+}

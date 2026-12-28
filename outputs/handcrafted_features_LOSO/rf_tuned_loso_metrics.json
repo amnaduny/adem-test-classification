@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.7,
+  "balanced_accuracy": 0.7,
+  "roc_auc": 0.71,
+  "sensitivity": 0.7,
+  "specificity": 0.7,
+  "precision": 0.7,
+  "npv": 0.7,
+  "f1": 0.7,
+  "mcc": 0.4,
+  "tp": 7.0,
+  "fn": 3.0,
+  "tn": 7.0,
+  "fp": 3.0,
+  "perm_accuracy": 0.7,
+  "perm_chance_mean": 0.518,
+  "p_value": 0.19607843137254902,
+  "final_best_params": {
+    "randomforestclassifier__max_depth": "2",
+    "randomforestclassifier__max_features": "sqrt",
+    "randomforestclassifier__min_samples_leaf": "4"
+  }
+}

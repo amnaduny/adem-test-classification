@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.7,
+  "balanced_accuracy": 0.7,
+  "roc_auc": 0.78,
+  "sensitivity": 0.7,
+  "specificity": 0.7,
+  "precision": 0.7,
+  "npv": 0.7,
+  "f1": 0.7,
+  "mcc": 0.4,
+  "tp": 7.0,
+  "fn": 3.0,
+  "tn": 7.0,
+  "fp": 3.0,
+  "perm_accuracy": 0.7,
+  "perm_chance_mean": 0.47975000000000007,
+  "p_value": 0.08955223880597014
+}
